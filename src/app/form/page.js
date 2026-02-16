@@ -7,10 +7,11 @@ export default function FormPage() {
   const [name, setName] = useState("")
   const [submitted, setSubmitted] = useState(false)
 
-  const handleSubmit = (e) => {
-    e.preventDefault()
-    setSubmitted(true)
-  }
+// handle form submission
+const handleSubmit = (e) => {
+  e.preventDefault()
+  setSubmitted(true)
+}
 
   return (
     <div>
